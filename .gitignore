@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -136,9 +136,10 @@ A402_*.md
 *.pptx
 Presentation_Slides_Draft.md
 *.db
+*.pdf
 
-# Internship and University Docs (Do not push to org repo)
-*.docx
-A402_*.md
-*.pptx
-Presentation_Slides_Draft.md
+# Extraction temp files (report writing)
+extracted_*.txt
+extract_all.py
+read_doc.py
+docs/docx_images/
