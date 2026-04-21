@@ -6,8 +6,8 @@ Thank you for your interest in contributing to AIEAT! This document provides gui
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/JedsadaACP/AIEAT_Internship.git
-   cd AIEAT_Internship
+   git clone https://github.com/aieat-aispace/AIEAT-News-monitoring.git
+   cd AIEAT-News-monitoring
    ```
 
 2. **Install dependencies**

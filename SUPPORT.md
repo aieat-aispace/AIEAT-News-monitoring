@@ -5,7 +5,7 @@
 If you need help with AIEAT, here are your options:
 
 ### Bug Reports
-If you encounter a bug, please open an issue on our [GitHub Issues](https://github.com/JedsadaACP/AIEAT_Internship/issues) page using the **Bug Report** template.
+If you encounter a bug, please open an issue on our [GitHub Issues](https://github.com/aieat-aispace/AIEAT-News-monitoring/issues) page using the **Bug Report** template.
 
 ### Feature Requests
 Have an idea for improvement? Open an issue using the **Feature Request** template.

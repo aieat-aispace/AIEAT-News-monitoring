@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
 [![Flet](https://img.shields.io/badge/Flet-UI-purple)](https://flet.dev/)
-[![Downloads](https://img.shields.io/github/downloads/JedsadaACP/AIEAT_Internship/total)](https://github.com/JedsadaACP/AIEAT_Internship/releases)
+[![Downloads](https://img.shields.io/github/downloads/aieat-aispace/AIEAT-News-monitoring/total)](https://github.com/aieat-aispace/AIEAT-News-monitoring/releases)
 
 A local-first news intelligence dashboard that scrapes, scores, and translates articles using a local AI engine. No cloud dependency — everything runs on your machine.
 
@@ -38,7 +38,7 @@ AIEAT is designed for content writers, social media managers, and news analysts 
 
 ## Quick Start Installation
 
-1. Download **`AIEAT_Setup.exe`** from the [GitHub Releases](https://github.com/JedsadaACP/AIEAT_Internship/releases) page.
+1. Download **`AIEAT_Setup.exe`** from the [GitHub Releases](https://github.com/aieat-aispace/AIEAT-News-monitoring/releases) page.
 2. Double-click to run the installer.
    > ⚠️ **Note (Windows SmartScreen):** As this is an indie open-source release without a paid code-signing certificate, Windows SmartScreen may show a blue "Windows protected your PC" warning. Click **"More info"**, and then click **"Run anyway"**.
 3. Optionally install Ollama during setup (highly recommended for AI scanning and translation).
@@ -57,7 +57,7 @@ Contributions are welcome! Please read our [Contributing Guide](./CONTRIBUTING.m
 
 ## Support & Contact
 
-- **Issues & Support:** Please open an issue on our [GitHub Issues](https://github.com/JedsadaACP/AIEAT_Internship/issues) page.
+- **Issues & Support:** Please open an issue on our [GitHub Issues](https://github.com/aieat-aispace/AIEAT-News-monitoring/issues) page.
 - **Security:** If you find a security vulnerability, please refer to our [Security Policy](./SECURITY.md) privately.
 
 ## License
